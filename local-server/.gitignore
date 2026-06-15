@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Local databases (SQLite)
+*.db
+*.db-shm
+*.db-wal
+
+# Build and Packaging outputs
+dist/
+releases/
+*.exe
+
+# Environment variables
+.env
+.env*.local
+
+# Logs
+logs/
+*.log
+
+# Editor configurations
+.vscode/
+.idea/
+.DS_Store
